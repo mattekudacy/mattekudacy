@@ -14,12 +14,12 @@ Check out the useless libraries I developed at [pypi.org](https://pypi.org/user/
   <img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=mattekudacy&repo=notevision-app&theme=radical" />
 </a>
 
-<a href="https://github.com/mattekudacy/ELIFAI_V2">
-  <img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=mattekudacy&repo=ELIFAI_V2&hline_height=50&theme=radical" />
+<a href="https://github.com/mattekudacy/triage">
+  <img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=mattekudacy&repo=triage&hline_height=50&theme=radical" />
 </a>  
 
-<a href="https://github.com/mattekudacy/pycon2024-accred">
-  <img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=mattekudacy&repo=pycon2024-accred&hline_height=50&theme=radical" />
+<a href="https://github.com/mattekudacy/dtx-python">
+  <img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=mattekudacy&repo=dtx-python&hline_height=50&theme=radical" />
 </a>  
 <a href="https://github.com/mattekudacy/toneterra">
   <img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=mattekudacy&repo=toneterra&hline_height=50&theme=radical" />
